@@ -1,0 +1,121 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه گیاهان آپارتمانی | گلدانک</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- هدر -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <h1>گلدانک</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">خانه</a></li>
+                    <li><a href="#products">محصولات</a></li>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#contact">تماس با ما</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <a href="cart.html" id="cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بخش اصلی -->
+    <main class="container">
+        <!-- معرفی -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>زیبایی طبیعت را به خانه خود بیاورید</h2>
+                <p>با انتخاب از میان بهترین گیاهان آپارتمانی، فضای خانه یا محل کار خود را سرسبز و پرانرژی کنید</p>
+                <a href="#products" class="btn">مشاهده محصولات</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="گیاهان آپارتمانی">
+            </div>
+        </section>
+
+        <!-- محصولات -->
+        <section id="products">
+            <h2 class="section-title">محصولات ما</h2>
+            <div class="products-grid" id="products-container">
+                <!-- محصولات توسط JavaScript به اینجا اضافه می‌شوند -->
+            </div>
+        </section>
+
+        <!-- درباره ما -->
+        <section id="about" class="about-section">
+            <h2 class="section-title">درباره گلدانک</h2>
+            <p>ما در گلدانک باور داریم که گیاهان نه تنها زیبایی به فضای زندگی می‌بخشند، بلکه تأثیر مثبتی بر سلامت روح و روان انسان دارند. از این رو با ارائه بهترین و مقاوم‌ترین گیاهان آپارتمانی، به شما کمک می‌کنیم تا طبیعت را به خانه‌های خود دعوت کنید.</p>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-truck"></i>
+                    <h3>ارسال سریع</h3>
+                    <p>ارسال در کمترین زمان ممکن به سراسر کشور</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-seedling"></i>
+                    <h3>گارانتی سلامت</h3>
+                    <p>گارانتی سلامت گیاه به مدت 30 روز</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>مشاوره رایگان</h3>
+                    <p>مشاوره رایگان برای نگهداری از گیاهان</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- فوتر -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>گلدانک</h3>
+                    <p>فروشگاه تخصصی گیاهان آپارتمانی</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>لینک‌های مفید</h3>
+                    <ul>
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="#products">محصولات</a></li>
+                        <li><a href="#about">درباره ما</a></li>
+                        <li><a href="cart.html">سبد خرید</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تماس با ما</h3>
+                    <p><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</p>
+                    <p><i class="fas fa-envelope"></i> info@goldanak.ir</p>
+                    <p><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© ۲۰۲۳ گلدانک. تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
