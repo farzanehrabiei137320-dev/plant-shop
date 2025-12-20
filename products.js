@@ -1,4 +1,4 @@
-```javascript
+
 // آرایه محصولات
 const products = [
     {
@@ -275,7 +275,8 @@ const products = [
         potSize: "8 سانتی‌متر"
     }
 ];
-```
+
+
 
 
 
