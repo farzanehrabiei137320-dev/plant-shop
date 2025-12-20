@@ -89,19 +89,20 @@ function displayProducts() {
         productCard.className = 'product-card';
         
         productCard.innerHTML = `
-            <img src="${product.images[0]}" alt="${product.name}" class="product-image">
-            <div class="product-info">
-                <h3 class="product-name">${product.name}</h3>
-                <p class="product-description">${product.shortDescription}</p>
-                <div class="product-price">${product.price.toLocaleString()} تومان</div>
-                <div class="product-actions">
-                    <a href="product.html?id=${product.id}" class="view-details">مشاهده جزئیات</a>
-                    <button class="add-to-cart" onclick="addToCart(${product.id})">
-                        <i class="fas fa-cart-plus"></i> افزودن به سبد
-                    </button>
-                </div>
-            </div>
-        `;
+  <img src="${product.images[0]}" alt="${product.name}" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">${product.name}</h3>
+    <p class="product-description">${product.shortDescription}</p>
+    <div class="product-price">${product.price.toLocaleString()} تومان</div>
+    <div class="product-actions">
+      <a href="product.html?id=${product.id}" class="view-details">مشاهده</a>
+      <button class="add-to-cart" onclick="addToCart(${product.id})">
+        <i class="fas fa-cart-plus"></i>
+      </button>
+    </div>
+  </div>
+`
+            
         
         productsContainer.appendChild(productCard);
     });
@@ -528,3 +529,4 @@ document.addEventListener('DOMContentLoaded', function() {
 </html>
 
 ```
+
