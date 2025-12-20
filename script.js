@@ -49,7 +49,7 @@ function addToCart(productId, quantity = 1) {
     updateCartCount();
     
     // نمایش پیام موفقیت
-    alert(`${product.name} به سبد خرید اضافه شد!`);
+    alert("${product.name} به سبد خرید اضافه شد!");
 }
 
 // حذف محصول از سبد خرید
@@ -526,4 +526,5 @@ document.addEventListener('DOMContentLoaded', function() {
     <script src="script.js"></script>
 </body>
 </html>
+
 ```
