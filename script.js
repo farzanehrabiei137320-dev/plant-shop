@@ -101,7 +101,7 @@ function displayProducts() {
       </button>
     </div>
   </div>
-`
+;`
             
         
         productsContainer.appendChild(productCard);
@@ -529,4 +529,5 @@ document.addEventListener('DOMContentLoaded', function() {
 </html>
 
 ```
+
 
