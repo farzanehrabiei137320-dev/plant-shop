@@ -8,9 +8,9 @@ const products = [
         fullDescription: "سانسوریا یا زبان مادرشوهر از گیاهان بسیار مقاوم و مناسب برای مبتدیان است. این گیاه نیاز به نور غیرمستقیم دارد و آبیاری آن هر دو هفته یکبار کافی است. سانسوریا توانایی بالایی در تصفیه هوا و حذف فرمالدئید و بنزن دارد.",
         price: 85000,
         images: [
-            "images/plant1-1.jpg"
-            "images/plant1-1.jpg"
-            "images.plant1-1.jpg"
+            ,"images/plant1-1.jpg"
+            ,"images/plant1-1.jpg"
+             "images/plant1-1.jpg"
         ],
         category: "گیاهان مقاوم",
         careLevel: "آسان",
@@ -273,6 +273,7 @@ const products = [
     }
 ];
 ```
+
 
 
 
