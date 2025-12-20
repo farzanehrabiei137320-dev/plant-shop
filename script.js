@@ -78,34 +78,23 @@ function updateCartItemQuantity(productId, newQuantity) {
 
 // نمایش محصولات در صفحه اصلی
 function displayProducts() {
-    const productsContainer = document.getElementById('products-container');
-    
-    if (!productsContainer) return;
-    
-    productsContainer.innerHTML = '';
-    
-    products.forEach(product => {
-        const productCard = document.createElement('div');
-        productCard.className = 'product-card';
-        
-        productCard.innerHTML = `
-  <img src="${product.images[0]}" alt="${product.name}" class="product-image">
-  <div class="product-info">
-    <h3 class="product-name">${product.name}</h3>
-    <p class="product-description">${product.shortDescription}</p>
-    <div class="product-price">${product.price.toLocaleString()} تومان</div>
-    <div class="product-actions">
-      <a href="product.html?id=${product.id}" class="view-details">مشاهده</a>
-      <button class="add-to-cart" onclick="addToCart(${product.id})">
-        <i class="fas fa-cart-plus"></i>
-      </button>
-    </div>
-  </div>
-;`
-            
-        
-        productsContainer.appendChild(productCard);
-    });
+  const productsContainer = document.getElementById("products-container");
+  if (!productsContainer) return;
+
+  productsContainer.innerHTML = "";
+
+  products.forEach(product => {
+    const productCard = document.createElement("div");
+    productCard.className = "product-card";
+
+    productCard.innerHTML = `
+      <h3>${product.name}</h3>
+      <p>${product.shortDescription}</p>
+      <div>${product.price}</div>
+    `;
+
+    productsContainer.appendChild(productCard);
+  });
 }
 
 // نمایش جزئیات محصول
@@ -529,6 +518,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </html>
 
 ```
+
 
 
 
