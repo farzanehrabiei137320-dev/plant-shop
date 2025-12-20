@@ -1,4 +1,4 @@
-```javascript
+
 // مدیریت سبد خرید
 let cart = JSON.parse(localStorage.getItem('cart')) || [];
 
@@ -517,7 +517,8 @@ document.addEventListener('DOMContentLoaded', function() {
 </body>
 </html>
 
-```
+
+
 
 
 
