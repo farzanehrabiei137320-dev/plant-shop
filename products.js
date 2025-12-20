@@ -11,7 +11,7 @@ const products = [
   "images/plant1-1.jpg",
   "images/plant1-1.jpg",
   "images/plant1-1.jpg"
-]
+],
     
         category: "گیاهان مقاوم",
         careLevel: "آسان",
@@ -30,7 +30,7 @@ const products = [
   "images/plant1-2.jpg",
   "images/plant1-2.jpg",
   "images/plant1-2.jpg"
-]
+],
 
         category: "گیاهان رونده",
         careLevel: "آسان",
@@ -49,7 +49,7 @@ const products = [
   "images/plant1-3.jpg",
   "images/plant1-3.jpg",
   "images/plant1-3.jpg"
-]
+],
         
         category: "درختچه‌های آپارتمانی",
         careLevel: "متوسط",
@@ -68,7 +68,7 @@ const products = [
   "images/plant2-1.jpg",
   "images/plant2-1.jpg",
   "images/plant2-1.jpg"
-]
+],
         category: "گیاهان گل‌دهنده",
         careLevel: "متوسط",
         light: "نور متوسط",
@@ -84,9 +84,9 @@ const products = [
         price: 110000,
         images: [
   "images/plant2-2.jpg",
-  "plant2-2.jpg",
+  "images/plant2-2.jpg",
   "images/plant2-2.jpg"
-]
+],
         category: "گیاهان مقاوم",
         careLevel: "آسان",
         light: "نور کم تا متوسط",
@@ -104,7 +104,7 @@ const products = [
   "images/plant2-3.jpg",
   "images/plant2-3.jpg",
   "images/plant2-3.jpg"
-]
+],
         category: "درختچه‌های آپارتمانی",
         careLevel: "متوسط",
         light: "نور غیرمستقیم",
@@ -122,7 +122,7 @@ const products = [
   "images/plant3-1.jpg",
   "images/plant3-1.jpg",
   "images/plant3-1.jpg"
-]
+],
         category: "کاکتوس و ساکولنت",
         careLevel: "آسان",
         light: "نور مستقیم",
@@ -140,7 +140,7 @@ const products = [
   "images/plant3-2.jpg",
   "images/plant3-2.jpg",
   "images/plant3-2.jpg"
-]
+],
         category: "گیاهان دارویی",
         careLevel: "آسان",
         light: "نور زیاد",
@@ -158,7 +158,7 @@ const products = [
   "images/plant3-3.jpg",
   "images/plant3-3.jpg",
   "images/plant3-3.jpg"
-]
+],
         category: "گیاهان گل‌دهنده",
         careLevel: "متوسط",
         light: "نور غیرمستقیم",
@@ -176,7 +176,7 @@ const products = [
   "images/plant4-1.jpg",
   "images/plant4-1.jpg",
   "images/plant4-1.jpg"
-] 
+] ,
         category: "گیاهان رونده",
         careLevel: "آسان",
         light: "نور متوسط",
@@ -194,7 +194,7 @@ const products = [
   "images/plant4-2.jpg",
   "images/plant4-2.jpg",
   "images/plant4-2.jpg"
-]
+],
         category: "گیاهان مقاوم",
         careLevel: "آسان",
         light: "نور کم تا متوسط",
@@ -212,7 +212,7 @@ const products = [
   "images/plant4-3.jpg",
   "images/plant4-3.jpg",
   "images/plant4-3.jpg"
-]
+],
         category: "گیاهان رنگارنگ",
         careLevel: "متوسط",
         light: "نور غیرمستقیم",
@@ -230,7 +230,7 @@ const products = [
   "images/plant5-1.jpg",
   "images/plant5-1.jpg",
   "images/plant5-1.jpg"
-]
+],
         category: "گیاهان کوچک",
         careLevel: "آسان",
         light: "نور متوسط",
@@ -248,7 +248,7 @@ const products = [
   "images/plant5-2.jpg",
   "images/plant5-2.jpg",
   "images/plant5-2.jpg"
-]
+],
         category: "ساکولنت",
         careLevel: "آسان",
         light: "نور زیاد",
@@ -266,7 +266,7 @@ const products = [
   "images/plant5-3.jpg",
   "images/plant5-3.jpg",
   "images/plant5-3.jpg"
-]
+],
         category: "گیاهان گل‌دهنده",
         careLevel: "متوسط",
         light: "نور غیرمستقیم",
@@ -275,6 +275,7 @@ const products = [
         potSize: "8 سانتی‌متر"
     }
 ];
+
 
 
 
