@@ -1,5 +1,5 @@
 ```css
-/* استایل کلی 
+/* استایل کلی */
 * {
     margin: 0;
     padding: 0;
@@ -35,7 +35,7 @@ body {
     padding: 0 20px;
 }
 
-/* هدر 
+/* هدر */
 header {
     background-color: var(--white);
     box-shadow: var(--shadow);
@@ -287,7 +287,7 @@ nav {
     color: white;
 }
 
-/* صفحه جزئیات محصول 
+/* صفحه جزئیات محصول */
 .product-detail {
     padding: 40px 0;
 }
@@ -441,3 +441,4 @@ nav {
 
 }
 */
+
